@@ -203,7 +203,7 @@
 											"top": 282,
 											"width": 199,
 											"height": 13,
-											"text": "+lecturaActual: double",
+											"text": "-lecturaActual: double",
 											"horizontalAlignment": 0
 										}
 									],
@@ -665,7 +665,7 @@
 											"top": 486,
 											"width": 214.9951171875,
 											"height": 13,
-											"text": "+ruc: String",
+											"text": "-ruc: String",
 											"horizontalAlignment": 0
 										},
 										{
@@ -682,7 +682,7 @@
 											"top": 501,
 											"width": 214.9951171875,
 											"height": 13,
-											"text": "+razonSocial: String",
+											"text": "-razonSocial: String",
 											"horizontalAlignment": 0
 										},
 										{
@@ -699,7 +699,7 @@
 											"top": 516,
 											"width": 214.9951171875,
 											"height": 13,
-											"text": "+cargoRecoleccionDesechos: double",
+											"text": "-cargoRecoleccionDesechos: double",
 											"horizontalAlignment": 0
 										}
 									],
@@ -1402,6 +1402,7 @@
 								"$ref": "AAAAAAGiLXuT8R0lJxk="
 							},
 							"name": "lecturaActual",
+							"visibility": "private",
 							"type": "double"
 						}
 					],
@@ -1551,6 +1552,7 @@
 								"$ref": "AAAAAAGiLYNJ5h3i3lo="
 							},
 							"name": "ruc",
+							"visibility": "private",
 							"type": "String"
 						},
 						{
@@ -1560,6 +1562,7 @@
 								"$ref": "AAAAAAGiLYNJ5h3i3lo="
 							},
 							"name": "razonSocial",
+							"visibility": "private",
 							"type": "String"
 						},
 						{
@@ -1569,6 +1572,7 @@
 								"$ref": "AAAAAAGiLYNJ5h3i3lo="
 							},
 							"name": "cargoRecoleccionDesechos",
+							"visibility": "private",
 							"type": "double"
 						}
 					],
