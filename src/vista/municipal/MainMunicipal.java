@@ -6,11 +6,11 @@ package vista.municipal;
 
 import modelo.municipal.SuministroIndustrial;
 
-
 /**
  *
  * @author ASUS
  */
+
 public class MainMunicipal {
     public static void main(String[] args) {
         SuministroIndustrial fabrica1 = new SuministroIndustrial(
@@ -25,7 +25,10 @@ public class MainMunicipal {
             14000.0      // lecturaActual
         );
 
+
         System.out.println(fabrica1.generarDocumentoCobro());
     }
-
 }
+
+
+
