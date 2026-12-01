@@ -36,5 +36,6 @@ public class MainTemu {
 
         Vendedor vend1 = (Vendedor) u; // Downcasting
         System.out.println(vend1.toString());
+       
     }
 }
